@@ -2,6 +2,8 @@
 
 A Windows desktop app for playing Magic: The Gathering Commander (EDH) against bots. Import your deck from Archidekt, pick 1–3 bots (difficulty and deck each, or a random precon), and play. The rules are enforced by the open-source [Forge](https://github.com/Card-Forge/forge) engine, so the app only lets you make legal plays. Cards you can play glow blue, and a popup tells you when an opponent's spell gives you a chance to respond.
 
+Made by Zarif Salauddin ([@Sunless321](https://github.com/Sunless321)).
+
 ## Install (for players)
 
 1. Download `Commander Duel Setup <version>.exe` from the Releases page.
